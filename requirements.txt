@@ -1,0 +1,2 @@
+anthropic>=2.4.0
+anki>=26.9      # only for src/tools/apply_to_collection.py - same major version as your Anki

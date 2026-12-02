@@ -1,0 +1,6 @@
+/.api_key
+/.venv/
+/input/
+/output/
+/results/
+__pycache__/
